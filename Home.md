@@ -9,6 +9,7 @@ At this point, we need to coordinate access to code and data. Likely, we need to
 1. John's software:
   - BID (Berkeley Institute of Design) Data project: http://bid2.berkeley.edu/bid-data-project/
   - The tooling itself: https://github.com/BIDData/BIDMach
+  - On stout, look in /big/code/BIDMach/bin for the parsing code
 
 1. Info on the research done so far on Stress Management (it does not have a lot on data mining): http://bid.berkeley.edu/stressmanagement/  
 
