@@ -1,5 +1,7 @@
 This is intended to be an internal set of documents to help organize the livejournal text analysis project.
 
+There's a discussion group called `berkeley-dsc` under http://msdse.slack.com (you can install a local app, or just use the browser).
+
 At this point, we need to coordinate access to code and data. Likely, we need to arrange for accounts on Prof. Canny's GPU workstation that already has the full livejournal dataset. Pablo will be reporting back soon.
 
 ## Resources
