@@ -16,8 +16,8 @@ Many of the events (how many?) are tagged with a current mood, in the xml files 
 
 `/meta/` 
 This folder contains some meta-data about the dataset. Here are some guesses as to what they mean:
-* `/meta/activity` List of each username and the number of events they initiated in the form
-  `bob|2792`.  One line per user.
+* `/meta/activity` List of each username and the number of events(?) they initiated in the form
+  `bob|2792`.  One line per user. Note that the numbers shown do not always correspond to the number of xml `<post>`s.
 * `/meta/birth` User supplied birth dates, e.g. `chibimateo|1983-06-11`. May be partial dates, for example `valdorgassel|01-16`.
 * `/meta/graph.db` ??? 
 * `/meta/interests` One line per user per interest: `bob|alternative education`
