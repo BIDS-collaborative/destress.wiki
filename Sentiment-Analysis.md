@@ -6,5 +6,5 @@ Use the LiveJournal moodid tag as ground truth for predicting mood from blog tex
 Russell, "A circumplex model of affect" (1980). [http://dx.doi.org/10.1037/h0077714](http://dx.doi.org/10.1037/h0077714)
 
 #### Previous Work in Machine Learning
-Keshtkar and Inkpen, "A hierarchical approach to mood classification in blogs" (2011). [http://dx.doi.org/10.1017/S1351324911000118](http://dx.doi.org/10.1017/S1351324911000118)
-_An analysis of LiveJournal data using the tree structure from LiveJournal to improve accuracy of classifying to all of the 132 moods. Good summary statistics on the data are displayed as well. Do we have the same data set? _
+Keshtkar and Inkpen, "A hierarchical approach to mood classification in blogs" (2011). [http://dx.doi.org/10.1017/S1351324911000118](http://dx.doi.org/10.1017/S1351324911000118)  
+*An analysis of LiveJournal data using the tree structure from LiveJournal to improve accuracy of classifying to all of the 132 moods. Good summary statistics on the data are displayed as well. Do we have the same data set?*
