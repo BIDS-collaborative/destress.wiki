@@ -9,6 +9,9 @@ It's managed with git annex. This means you can make a git clone of the /var/loc
 `/events/`
 This folder contains 1281 folders. There is one .xml file per user in the folder corresponding to the first two characters of their userid. This file contains information about all of the events initiated by that user.
 
+`/index/`
+???
+
 `/meta/` 
 This folder contains some meta-data about the dataset. Here are some guesses as to what they mean:
 * `/meta/activity` List of each username and the number of events they initiated in the form
@@ -18,3 +21,9 @@ This folder contains some meta-data about the dataset. Here are some guesses as 
 * `/meta/interests' One line per user per interest: `bob|alternative education`
 * `/meta/location'  One line per user specifying country only: `xxlilqt4evxx|US`
 * `/meta/schools` List of users who identified themselves with schools. Format is `userid schoolid startyear endyear`, e.g. `alicdeni83 82881 1988 1994`. There is one line per user per school. I don't know how to decode school ids.
+
+`/names/name2id_0`
+Key for decoding the user numbers to user names, e.g. `1|bob` or `194|liamtheruiner`. Do these user numbers show up anywhere except in `/meta/graph.db`?
+
+
+
