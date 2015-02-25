@@ -1,0 +1,20 @@
+#### Where to find the Data #
+
+We can find the livejournal data here on mercury: `/var/local/destress/lj-annex/data/`
+
+It's managed with git annex. This means you can make a git clone of the /var/local/destress/lj-annex (which is also a "regular" git repo). You can do this by providing this remote: `<yourname>@mercury...:/var/local/destress/lj-annex`. Once that's done, if you want to use git annex, type `git annex init <name>` in your clone, the name will be a unique identifier that is scoped only to that clone. Git annex will automatically grab data from any remote it has access to. All you do when you want a specific file is `git annex get <filename>`. More info [here](https://git-annex.branchable.com/).
+
+#### What's in the Data #
+
+`/events/`
+This folder contains 1281 folders. There is one .xml file per user in the folder corresponding to the first two characters of their userid. This file contains information about all of the events initiated by that user.
+
+`/meta/` 
+This folder contains some meta-data about the dataset. Here are some guesses as to what they mean:
+* `/meta/activity` List of each username and the number of events they initiated in the form
+  `bob|2792`.  One line per user.
+* `/meta/birth` User supplied birth dates, e.g. `chibimateo|1983-06-11`. May be partial dates, for example `valdorgassel|01-16`.
+* `/meta/graph.db' ??? 
+* `/meta/interests' One line per user per interest: `bob|alternative education`
+* `/meta/location'  One line per user specifying country only: `xxlilqt4evxx|US`
+* `/meta/schools` List of users who identified themselves with schools. Format is `userid schoolid startyear endyear`, e.g. `alicdeni83 82881 1988 1994`. There is one line per user per school. I don't know how to decode school ids.
