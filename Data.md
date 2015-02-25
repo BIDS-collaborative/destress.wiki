@@ -17,9 +17,9 @@ This folder contains some meta-data about the dataset. Here are some guesses as 
 * `/meta/activity` List of each username and the number of events they initiated in the form
   `bob|2792`.  One line per user.
 * `/meta/birth` User supplied birth dates, e.g. `chibimateo|1983-06-11`. May be partial dates, for example `valdorgassel|01-16`.
-* `/meta/graph.db' ??? 
-* `/meta/interests' One line per user per interest: `bob|alternative education`
-* `/meta/location'  One line per user specifying country only: `xxlilqt4evxx|US`
+* `/meta/graph.db` ??? 
+* `/meta/interests` One line per user per interest: `bob|alternative education`
+* `/meta/location`  One line per user specifying country only: `xxlilqt4evxx|US`
 * `/meta/schools` List of users who identified themselves with schools. Format is `userid schoolid startyear endyear`, e.g. `alicdeni83 82881 1988 1994`. There is one line per user per school. I don't know how to decode school ids.
 
 `/names/name2id_0`
