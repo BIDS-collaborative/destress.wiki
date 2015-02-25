@@ -9,6 +9,8 @@ It's managed with git annex. This means you can make a git clone of the /var/loc
 `/events/`
 This folder contains 1281 folders. There is one .xml file per user in the folder corresponding to the first two characters of their userid. This file contains information about all of the events initiated by that user.
 
+Many of the events (how many?) are tagged with a current mood, in the xml files this looks like `<current_moodid><int>87</int></current_moodid>`. Here 87 indicates the mood 'awake.' There are 132 moods, and it's also possible to specify a custom mood. These moods are displayed at [LiveJournal Mood Tree](http://www.livejournal.com/moodlist.bml?moodtheme=607838&mode=tree). The csv file [https://github.com/berkeley-dsc/destress/blob/master/moodids.csv](https://github.com/berkeley-dsc/destress/blob/master/moodids.csv) contains a list of all the moodids, the mood they correspond to, the level in the tree, and the parent mood in the tree.
+
 `/index/`
 ???
 
