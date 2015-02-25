@@ -7,6 +7,7 @@ Please add your focus here!
 * @coryschillaci
 * @anasrferreira
 * @xih
+* @lambdaloop (Pierre) - social scientist
 
 ### Leadership
 
@@ -20,7 +21,5 @@ Please add your focus here!
 
 ### Uncertain
 
-* @lambdaloop
-* @syzhao326
-* Pierre (handle needed - social scientist)
+* @syzhao326 - please identify yourself?
 
