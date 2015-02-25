@@ -2,10 +2,8 @@ Please add your focus here!
 
 ### Team
 
-* @syzhao326
 * @helgammal
 * @geneyoo
-* @lambdaloop
 * @coryschillaci
 * @anasrferreira
 * @xih
@@ -19,3 +17,10 @@ Please add your focus here!
 
 * @davclark - infrastructure, project facilitation
 * @anthonysuen
+
+### Uncertain
+
+* @lambdaloop
+* @syzhao326
+* Pierre (handle needed - social scientist)
+
