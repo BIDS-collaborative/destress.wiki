@@ -16,4 +16,4 @@ There's a discussion group called `berkeley-dsc` under http://msdse.slack.com (y
   - Survey: http://nursing.ucsf.edu/sites/nursing.ucsf.edu/files/LifeEventsQues.pdf  
   - Pablo's document with *potential* basis for the regular expressions that will represent LEQ (the examples here come from sampling over the data manually, so it is not exhaustive at all) is in our ["Destress" google drive folder](https://drive.google.com/a/berkeley.edu/folderview?id=0B2JP4TBQGyuXSEVNZmRQZHhMb3c&usp=sharing).
 
-1. See here for location of the [[full data set|Finding-Data]]. Sample raw data form the livejournal database is also in our [google drive folder](https://drive.google.com/a/berkeley.edu/folderview?id=0B2JP4TBQGyuXSEVNZmRQZHhMb3c&usp=sharing) (only one directory out of 1282 directories with about 100 to 200 users per subdirectory).
+1. See here for location of the [[full data set|Data]]. Sample raw data form the livejournal database is also in our [google drive folder](https://drive.google.com/a/berkeley.edu/folderview?id=0B2JP4TBQGyuXSEVNZmRQZHhMb3c&usp=sharing) (only one directory out of 1282 directories with about 100 to 200 users per subdirectory).
