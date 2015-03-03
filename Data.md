@@ -19,13 +19,13 @@ This folder contains some meta-data about the dataset. Here are some guesses as 
 * `/meta/activity` List of each username and the number of events(?) they initiated in the form
   `bob|2792`.  One line per user. Note that the numbers shown do not always correspond to the number of xml `<post>`s.
 * `/meta/birth` User supplied birth dates, e.g. `chibimateo|1983-06-11`. May be partial dates, for example `valdorgassel|01-16`.
-* `/meta/graph.db` ??? 
-* `/meta/interests` One line per user per interest: `bob|alternative education`
+* `/meta/graph.db` ??? Since values are all between 1 and 3577166, it is presumably some sort of connectivity graph between users. Each line is, 'userIdNumber: otherUserIdNumber1 otherUserIdNumber2 otherUserIdNumber1', e.g.  '4: 109 25 110 23 107 111 90'.
+* `/meta/interests` Several lines per user per interest: `bob|alternative education`
 * `/meta/location`  One line per user specifying country only: `xxlilqt4evxx|US`
 * `/meta/schools` List of users who identified themselves with schools. Format is `userid schoolid startyear endyear`, e.g. `alicdeni83 82881 1988 1994`. There is one line per user per school. I don't know how to decode school ids.
 
 `/names/name2id_0`
-Key for decoding the user numbers to user names, e.g. `1|bob` or `194|liamtheruiner`. Do these user numbers show up anywhere except in `/meta/graph.db`?
+Key for decoding the user numbers to user names, e.g. `1|bob` or `194|liamtheruiner`. User id number: 1 to 3577166. Do these user numbers show up anywhere except in `/meta/graph.db`?
 
 
 
