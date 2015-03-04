@@ -2,7 +2,7 @@
 
 Use the LiveJournal moodid tag as ground truth for predicting mood from blog text.
 
-#### <current_moodid> tags #
+#### '<current_moodid>' tags #
 There are 132 mood ID numbers ranging from 1 to 134. These are listed in a [csv file](https://github.com/berkeley-dsc/destress/blob/master/moodids.csv). Note that there are no tags 50, 94. 
 
 #### Background in understanding affect
