@@ -14,7 +14,7 @@ This folder contains 1281 folders. There is one .xml file per user in the folder
 Many of the events (how many?) are tagged with a current mood, in the xml files this looks like `<current_moodid><int>87</int></current_moodid>`. Here 87 indicates the mood 'awake.' There are 132 moods, and it's also possible to specify a custom mood. These moods are displayed at [LiveJournal Mood Tree](http://www.livejournal.com/moodlist.bml?moodtheme=607838&mode=tree). The csv file [https://github.com/berkeley-dsc/destress/blob/master/moodids.csv](https://github.com/berkeley-dsc/destress/blob/master/moodids.csv) contains a list of all the moodids, the mood they correspond to, the level in the tree, and the parent mood in the tree.
 
 `/index/`
-???
+This folder contains the indices used for full-text searching via [Apache Lucene](http://lucene.apache.org/). It uses the inverted index to rank the documents based on how well they match the requested query. 
 
 `/meta/` 
 This folder contains some meta-data about the dataset. Here are some guesses as to what they mean:
