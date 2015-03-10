@@ -6,6 +6,8 @@ It's managed with git annex. This means you can make a git clone of the /var/loc
 
 Files concatenated by folder are available on Mercury at `~pierre/combined/events`. A list of all the original user files is at `~pierre/combined/files.txt`.
 
+All the concatenated files were tokenized using `xmltweet`. The output is saved in `/var/local/destress/tokenized`.
+
 #### What's in the Data #
 
 `/events/`
