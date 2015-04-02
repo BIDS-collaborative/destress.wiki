@@ -19,7 +19,3 @@ Please add your focus here!
 * @davclark - infrastructure, project facilitation
 * @anthonysuen
 
-### Uncertain
-
-* @syzhao326 - please identify yourself?
-
