@@ -9,7 +9,8 @@
 4. The dataset is then featurized by running  
 ```
 import featurizers._
-featurizeMoodID("/var/local/destress/tokenized/","/var/local/destress/tokenized/","/var/local/destress/featurized/","/var/local/destress/tokenized/fileList.txt")
+featurizeMoodID("/var/local/destress/tokenized/","/var/local/destress/tokenized/",
+     "/var/local/destress/featurized/","/var/local/destress/tokenized/fileList.txt")
 ```
 This requires that `featurizers.scala` has been compiled into the main BIDMach jar. Only `<string>` posts with `<current_moodid>` tags from the default list are currently featurized. Posts are represented in batches of 100,000 by two files, `data<number>.smat.lz4` and `data<number>.imat`. These are saved in `/var/local/destress/featurized`.  
 
