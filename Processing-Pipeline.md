@@ -1,11 +1,6 @@
-*All commands are as if run from BIDMach root.*
+The raw data was concatenated into files of approximately 100Mb using `destress/clean_data/combine_data.sh`. These files are available on Mercury at `/var/local/destress/combined`. 
+- The file `cu2.xml` includes the user **curiousallie**, whose file did not include a `</posts>` tag. This tag has been added to the end of `cu2.xml` by hand.
 
-1. Process raw xml using `/var/local/destress/scripts/xmltweet.exe` 
-  - this generates a sparse matrix of tokens
-  - xmltweet.exe has specialized date, emoticon, and XML tag handling (need pointer to docs)
-  - Updated version allows the user to specify output directory of files
-      - eg: `/path/to/parser/xmltweet.exe -i /path/infilename.xml -o /path/desired/xmlIMat/output/ -d /path/desired/dictionary/dictname`
-      - Output: `infilename.xml.imat`, `dictname.imat`, `dictname.sbmat`
+The data was tokenized using `destress/process_data/xmltweet.exe` with the flex file `destress/process_data/xmltweet.flex`. This flex file was tweaked from the BIDMach default to ignore the contents of `<base64>` tags and to properly parse the tag in `;</string>`. The script `destress/process_data/tokenize_files.sh` runs the flexer on all of the files in a specified directory. Tokenized representations are saved in `/var/local/destress/tokenized`.
 
-2. BIDMach proper (`./bidmach` or `./bidmach notebook`) can load and unify token dictionaries
-  - then, we do basic sentiment analysis based on "ground truth" emotions for now
+A master dictionary was then created using the scala/BIDMach script `destress/process_data/merge_dicts.scala`. This requires that `utils.scala` has been compiled into the main BIDMach jar. The master dictionary is created by merging one dictionary at a time, and trimming whenever the number of words exceeds 1 million. For the full dataset, only words which occurred fewer than 41 times were trimmed. The master dictionary and the corresponding counts are saved in `/var/local/destress/tokenized` as `masterDict.sbmat` and `masterDict.dmat`, respectively.
