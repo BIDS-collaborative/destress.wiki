@@ -14,7 +14,7 @@ featurizeMoodID("/var/local/destress/tokenized/","/var/local/destress/tokenized/
 ```
 This requires that `featurizers.scala` has been compiled into the main BIDMach jar<sup>[*](#myfootnote1)</sup>. Only `<string>` posts with `<current_moodid>` tags from the default list are currently featurized. Posts are represented in batches of 100,000 by two files, `data<number>.smat.lz4` and `data<number>.imat`. These are saved in `/var/local/destress/featurized`.  
 
-  - For each post, a bag of words representation is saved as a column in the sparse matrix, where the rows correspond to the entries in the master dictionary. 
+  - For each post, a bag of words representation is saved as a column in the sparse matrix, where the rows correspond to the entries in the master dictionary. The word indices start at 0 in both. The master dictionary is saved in `/var/local/destress/featurized`. A dmat of the word counts from the valid posts only, for sorting in preprocessing, is also saved here.
   - The dense IMat columns corresponding to the columns in the sparse matrix specify a userid number in the first row and the moodid in the second row. Note that users with no posts satisfying the above criteria are still assigned a userid number, so not all userids will appear. 
 
 <a name="myfootnote1"><sup>*</sup></a> For instructions on compiling scala code with bidmach dependencies, see [issue #25](https://github.com/berkeley-dsc/destress/issues/25).
