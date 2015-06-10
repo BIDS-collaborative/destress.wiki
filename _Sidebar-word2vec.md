@@ -1,3 +1,0 @@
-#Google News
-
-#Live Journal
