@@ -10,7 +10,8 @@ We are pursuing 2 approaches for our word2vec implementation. In both cases, we 
 4. Run Queries on the magic matrix
 
 #Google News
-
+We are simply using the provided word2vec model, that was trained on the Google News corpus:
+https://code.google.com/p/word2vec/
 
 #Live Journal
 
