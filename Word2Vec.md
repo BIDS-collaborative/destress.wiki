@@ -1,7 +1,9 @@
 #Overview
 We are pursuing 2 approaches for our word2vec implementation. In both cases, we are following the general steps:
 1) 
+
 2) 
+
 3)
 
 
