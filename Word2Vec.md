@@ -1,10 +1,11 @@
 #Overview
 We are pursuing 2 approaches for our word2vec implementation. In both cases, we are following the general steps:
-1) 
 
-2) 
+1. Convert word2vec model from .txt format to .fmat for BIDMach compatability 
 
-3)
+2. 
+
+3.
 
 
 #Google News
