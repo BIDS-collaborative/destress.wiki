@@ -5,10 +5,12 @@ We are pursuing 2 approaches for our word2vec implementation. In both cases, we 
 
 2. Generate our Data Matrix (more info below)
 
-3. Multiply Data Transpose with 
+3. Multiply Transpose of Data Matrix with word2vec matrix (This is our "magic matrix"
 
+4. Run Queries on the magic matrix
 
 #Google News
+
 
 #Live Journal
 
