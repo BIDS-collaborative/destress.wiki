@@ -5,9 +5,13 @@ We are pursuing 2 approaches for our word2vec implementation. In both cases, we 
 
 2. Generate our Data Matrix (more info below)
 
-3. Multiply Transpose of Data Matrix with word2vec matrix (This is our "magic matrix"
+3. Align indices of Data Matrix and word2vec Matrix (by aligning each with our MasterDictionary Matrix)
 
-4. Run Queries on the magic matrix
+4. Multiply Transpose of Data Matrix with word2vec matrix (This is our "magic matrix"
+
+5. Run Queries on the magic matrix
+
+#
 
 #Google News
 We are simply using the provided word2vec model, that was trained on the Google News corpus:
