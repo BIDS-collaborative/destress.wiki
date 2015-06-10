@@ -18,5 +18,7 @@ On Mercury, go to /home/gyoo/ and run the following:
     $ bash queryLJ.sh'
 
 In both instances, wait for BIDMach to load, and at the scala interpreter, run:
+    
     > query("sentence or word to query", X);
+
 where X = the number of results desired.
