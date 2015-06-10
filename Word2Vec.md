@@ -17,5 +17,6 @@ On Mercury, go to /home/gyoo/ and run the following:
 ##### Live Journal word2vec model :  
     $ bash queryLJ.sh'
 
-In both instances, wait for BIDMach to load, and run query("sentence or word to query", X);
+In both instances, wait for BIDMach to load, and at the scala interpreter, run:
+    > query("sentence or word to query", X);
 where X = the number of results desired.
