@@ -21,7 +21,7 @@ We are pursuing 2 approaches for our word2vec implementation. In both cases, we 
 We are simply using the provided word2vec model, that was trained on the Google News corpus:
 https://code.google.com/p/word2vec/
 
-#Live Journal
+### Live Journal
 
 #Running the word2vec queries:
 On Mercury, go to /home/gyoo/ and run the following:
