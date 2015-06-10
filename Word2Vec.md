@@ -3,9 +3,9 @@ We are pursuing 2 approaches for our word2vec implementation. In both cases, we 
 
 1. Convert word2vec model from .txt format to .fmat for BIDMach compatability 
 
-2. 
+2. Generate our Data Matrix (more info below)
 
-3.
+3. Multiply Data Transpose with 
 
 
 #Google News
