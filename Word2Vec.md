@@ -12,8 +12,8 @@ We are pursuing 2 approaches for our word2vec implementation. In both cases, we 
 #Running the word2vec queries:
 On Mercury, go to /home/gyoo/ and run the following:
    
-   ###google news word2vec model  :  'bash queryGoogle.sh'
-   ###Live Journal word2vec model :  'bash queryLJ.sh'
+   ### Google News word2vec model :  'bash queryGoogle.sh'
+   ### Live Journal word2vec model :  'bash queryLJ.sh'
 
 In both instances, wait for BIDMach to load, and run query("sentence or word to query", X);
 where X = the number of results desired.
