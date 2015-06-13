@@ -21,7 +21,16 @@ We are pursuing 2 approaches for our word2vec implementation. In both cases, we 
 We are simply using the provided word2vec model, that was trained on the Google News corpus:
 https://code.google.com/p/word2vec/
 
+It originally has 3,000,000 words in the model, but it was trimmed down to 994,949 words -- so it can match the words of our Master Dict (essentially the intersection of the two dictonaries)
+
 ### Live Journal
+We generated the word2vec model via Gensim (python word2vec library), using my script in the repo: /destress/word2vec/word2vecModel2.py and /destress/word2vec/word2vecConvert.py . It is constructed with the following parameters: 300 dimension vectors, skip-gram with max distance=10, minimum word freq=5, and sped up with 8 cores (on mercury).
+
+This is saved as a model in text format: /var/local/destress/LJ_training/word2vecTEXT.txt and is:
+-originally 1,375,836 words
+-trimmed to 994,949 words (to match the masterdict -- similar to what we did for the google news word2vec model)
+-trained only on our text corpus: /var/local/destress/text_sent_idsCAT
+
 
 #Running the word2vec queries:
 On Mercury, go to /home/gyoo/ and run the following:
