@@ -24,7 +24,11 @@ https://code.google.com/p/word2vec/
 It originally has 3,000,000 words in the model, but it was trimmed down to 994,949 words -- so it can match the words of our Master Dict (essentially the intersection of the two dictonaries)
 
 ### Live Journal
-We generated the word2vec model via Gensim (python word2vec library), using my script in the repo: /destress/word2vec/word2vecModel2.py and /destress/word2vec/word2vecConvert.py . It is constructed with the following parameters: 300 dimension vectors, skip-gram with max distance=10, minimum word freq=5, and sped up with 8 cores (on mercury).
+We generated the word2vec model via Gensim (python word2vec library), using my script in the repo: /destress/word2vec/word2vecModel2.py and /destress/word2vec/word2vecConvert.py . It is constructed with the following parameters: 
+-300 dimension vectors 
+-skip-gram with max distance=10
+-minimum word freq=5
+-sped up with 8 cores (on mercury).
 
 This is saved as a model in text format: /var/local/destress/LJ_training/word2vecTEXT.txt and is:
 -originally 1,375,836 words
