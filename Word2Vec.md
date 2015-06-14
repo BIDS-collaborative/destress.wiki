@@ -33,8 +33,12 @@ We generated the word2vec model via Gensim (python word2vec library), using my s
 This is saved as a model in text format: /var/local/destress/LJ_training/word2vecTEXT.txt and is:
 - originally 1,375,836 words
 - trimmed to 994,949 words (to match the masterdict -- similar to what we did for the google news word2vec model)
-- trained only on our text corpus: /var/local/destress/text_sent_idsCAT
 
+### LiveJournal Corpus
+The corpus we used to train our word2vec model was:
+- 9,727,733,625 words
+- 565,156,186 lines (sentences)
+- can be found at: /var/local/destress/text_sent_idsCAT
 
 #Running the word2vec queries:
 On Mercury, go to /home/gyoo/ and run the following:
