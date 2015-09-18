@@ -44,15 +44,15 @@ The corpus we used to train our word2vec model was:
 On Mercury, go to /home/gyoo/ and run the following:
    
 ##### Google News word2vec model :  
-    $ bash queryGoogle.sh'
+    $ bash query.sh'
 ##### Live Journal word2vec model :  
     $ bash queryLJ.sh'
 
 In both instances, wait for BIDMach to load, and at the scala interpreter, run:
     
-    > query("sentence or word to query", X, "filter_word");
+    > query("sentence or word to query", X, "filter");
 
-where X = the number of results desired.
+where X = the number of results desired. and "filter" is the word you do NOT want to see in your results.
 
 # Query Results
 ###### results for query = "illness"  (randomly selected)
