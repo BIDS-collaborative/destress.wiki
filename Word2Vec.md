@@ -50,7 +50,7 @@ On Mercury, go to /home/gyoo/ and run the following:
 
 In both instances, wait for BIDMach to load, and at the scala interpreter, run:
     
-    > query("sentence or word to query", X);
+    > query("sentence or word to query", X, "filter_word");
 
 where X = the number of results desired.
 
